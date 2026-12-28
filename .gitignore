@@ -1,0 +1,10 @@
+.venv/
+.env
+credentials/*
+!credentials/.gitkeep
+output/tmp/
+output/videos/*
+output/thumbnails/*
+output/*.sqlite
+output/*.jsonl
+__pycache__/
