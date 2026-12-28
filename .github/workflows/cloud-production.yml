@@ -1,7 +1,7 @@
 
 name: KHOJ ORIGIN Cloud Production
 
-on:
+'on':
   workflow_dispatch:
 
 permissions:
