@@ -1,4 +1,3 @@
-\
 import argparse, asyncio, json, os, re, subprocess, textwrap, uuid
 from pathlib import Path
 from datetime import datetime
